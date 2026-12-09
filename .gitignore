@@ -1,0 +1,20 @@
+# .NET / Visual Studio 編譯與暫存目錄
+[Bb]in/
+[Oo]bj/
+[Pp]ublish/
+[Oo]ut/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# 執行期測試履歷與個人網路紀錄 (避免將個人 IP / BSSID 誤上傳至 GitHub)
+[Ll]ogs/
+*.csv
+self-test-result.json
+
+# OS 暫存檔
+Thumbs.db
+Desktop.ini
+.DS_Store
